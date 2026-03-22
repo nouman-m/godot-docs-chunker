@@ -1,0 +1,24 @@
+paths:
+  prose_docs: "data/raw/docs"
+  class_docs: "data/raw/source_code"
+  chromadb: "data/chromadb"
+
+embedding:
+  model_name: "BAAI/bge-large-en-v1.5"
+  device: "auto"
+  normalize: true
+
+chunker:
+  max_chunk_tokens: 512
+  overlap_tokens: 50
+  prose:
+    heading_level: 2
+    code_examples: "inline"
+  class:
+    parsing_method: "classref_markers"
+    extract_members: true
+    code_examples: "inline"
+
+chromadb:
+  prose_collection: "prose_docs"
+  class_collection: "class_docs"
